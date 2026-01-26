@@ -30,7 +30,6 @@ I am an open-ended full-stack Web & Mobile App engineer with over 4 years of exp
 
 ## Development Toolkit
 - TypeScript
-- JavaScript
 - NextJs
 - ReactJs
 - React-Native
@@ -38,8 +37,6 @@ I am an open-ended full-stack Web & Mobile App engineer with over 4 years of exp
 - Node js
 - Express
 - Mongodb
-- HTML5
-- CSS3
 - Wordpress
 
 ## Portfolio
@@ -54,6 +51,7 @@ Checkout my [portfolio](https://www.nigerianwebdeveloper.ng/)
 
 ## Contact
 
-You can reach out via my email [email](mailto:longsaarmuknaan@gmail.com) or my [LinkedIn](https://www.linkedin.com/in/francis-longsaar-1443b91b3/)
+You can reach out via my [email](mailto:longsaarmuknaan@gmail.com) or my [LinkedIn](https://www.linkedin.com/in/francis-longsaar-1443b91b3/)
+You can also follow me on [x](https://www.linkedin.com/in/francis-longsaar-1443b91b3/](https://x.com/Jahrulezfrancis))
 
 
