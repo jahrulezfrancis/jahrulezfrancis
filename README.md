@@ -1,57 +1,46 @@
-### Howdy 👋, I'm  Longsaar Francis
+# Hi, I'm Francis Longsaar
 
-<!--
-**jahrulezfrancis/jahrulezfrancis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build software for the web, mobile, and Web3.
 
-Here are some ideas to get you started:
+Over the last five years, I've helped startups, founders, and open source communities turn ideas into products people actually use. My work spans SaaS platforms, AI applications, mobile apps, business websites, and blockchain products.
 
+Lately, I've been focused on **zero-knowledge identity** on **Stellar**—building tools that let people prove information about themselves without revealing the underlying data.
 
+## Tech Stack
 
+**Languages**  
+TypeScript • JavaScript • Rust • Cairo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact:...
--->
+**Frontend**  
+React • Next.js • React Native • Tailwind CSS
 
-I am an open-ended full-stack Web & Mobile App engineer with over 4 years of experience in building dynamic and responsive websites & mobile applications using technologies such as Nodejs, Express,ReactJS, NextJs, React-Native, Javascript, Typescript, HTML, and CSS. My expertise also extends to content management systems such as WordPress and Wix. I have a very solid foundation in web & app development which has enabled me develop clean, easy-to-maintain, and reusable code, resulting in scalable, fast, and visually stunning web & app solutions that elevate user experiences. I am committed to continuous learning and upskilling through relevant courses.  I am passionate about my skills, and I strive to meet deadlines and take every project, regardless of size, seriously. I'm actively seeking growth opportunities in the field of software engineering.
+**Backend**  
+Node.js • Express • Firebase • PostgreSQL • MongoDB • Prisma
 
-## My Skillset
+**Blockchain**  
+Stellar • Soroban • Starknet • Web3 Integrations
 
-- Full stack web development
-- Full stack mobile app developement
-- Front-end Development
-- Backend Development
-- Content management systems (Wordpress dev, Wix & Shopify)
+**Tools**  
+Git • GitHub • WordPress • Shopify • Wix
 
-## Development Toolkit
-- TypeScript
-- NextJs
-- ReactJs
-- React-Native
-- Firebase
-- Node js
-- Express
-- Mongodb
-- Wordpress
+## Open Source
 
-## Portfolio
-Checkout my [portfolio](https://www.nigerianwebdeveloper.ng/)
+I've contributed to **50+ open source repositories**, working across frontend, backend, accessibility, documentation, developer tooling, and blockchain applications. Open source has been my biggest learning platform and continues to shape how I build software.
 
-<!--Here are some of the projects I have worked on:
+## Current Focus
 
-- Project 1: [Online Clothing store](https://incomparable-llama-1cc35b.netlify.app/)
-<!-- - Project 2: [Project name](https://project-url.com)
-- Project 3: [Project name](https://project-url.com) -->
+- Zero-knowledge identity on Stellar
+- Full-stack web applications
+- Mobile applications
+- AI-powered products
+- Open source
 
+## Find Me
 
-## Contact
+**Portfolio:** https://francis.ng
 
-You can reach out via my [email](mailto:longsaarmuknaan@gmail.com) or my [LinkedIn](https://www.linkedin.com/in/francis-longsaar-1443b91b3/)
-You can also follow me on [x](https://www.linkedin.com/in/francis-longsaar-1443b91b3/](https://x.com/Jahrulezfrancis))
+**Email:** longsaarmuknaan@gmail.com
 
+**LinkedIn:** https://www.linkedin.com/in/francis-longsaar-1443b91b3
 
+**X:** https://x.com/Jahrulezfrancis
