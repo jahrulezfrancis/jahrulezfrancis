@@ -1,46 +1,66 @@
-# Hi, I'm Francis Longsaar
+<div align="center">
 
-I build software for the web, mobile, and Web3.
+<h1>Howdy! Thanks for stopping by. I'm Francis Longsaar.</h1>
 
-Over the last five years, I've helped startups, founders, and open source communities turn ideas into products people actually use. My work spans SaaS platforms, AI applications, mobile apps, business websites, and blockchain products.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=7C9CFF&center=true&vCenter=true&width=560&lines=Full+stack+%26+blockchain+engineer;Zero+knowledge+identity+on+Stellar;Web%2C+mobile%2C+and+Web3+products" alt="Typing animation" />
 
-Lately, I've been focused on **zero-knowledge identity** on **Stellar**—building tools that let people prove information about themselves without revealing the underlying data.
+<br/>
 
-## Tech Stack
+<a href="https://francis.ng"><img src="https://img.shields.io/badge/Portfolio-francis.ng-0B0F19?style=flat-square&logo=safari&logoColor=7C9CFF" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/francis-longsaar-1443b91b3"><img src="https://img.shields.io/badge/LinkedIn-0B0F19?style=flat-square&logo=linkedin&logoColor=7C9CFF" alt="LinkedIn" /></a>
+<a href="https://x.com/Jahrulezfrancis"><img src="https://img.shields.io/badge/X-0B0F19?style=flat-square&logo=x&logoColor=7C9CFF" alt="X" /></a>
+<a href="mailto:longsaarmuknaan@gmail.com"><img src="https://img.shields.io/badge/Email-0B0F19?style=flat-square&logo=gmail&logoColor=7C9CFF" alt="Email" /></a>
 
-**Languages**  
-TypeScript • JavaScript • Rust • Cairo
+<br/><br/>
 
-**Frontend**  
-React • Next.js • React Native • Tailwind CSS
+```ts
+const francis = {
+  role: "Full stack and blockchain engineer",
+  experience: "5 years shipping for startups, founders and open source teams",
+  openSource: "50+ repositories contributed to",
+  building: "Privacy preserving identity tooling on Stellar",
+  askMeAbout: ["Soroban", "Starknet", "Next.js", "React Native", "Prisma"],
+};
+```
 
-**Backend**  
-Node.js • Express • Firebase • PostgreSQL • MongoDB • Prisma
+I build web apps, mobile apps, and blockchain products that people actually use.<br/>
+Lately I have been working on zero knowledge identity, tools that let someone prove a fact about themselves<br/>
+without handing over the data behind it.
 
-**Blockchain**  
-Stellar • Soroban • Starknet • Web3 Integrations
+<br/>
 
-**Tools**  
-Git • GitHub • WordPress • Shopify • Wix
+<h3>Stack</h3>
 
-## Open Source
+<img src="https://skillicons.dev/icons?i=ts,js,rust,react,nextjs,tailwind,nodejs,express,firebase,postgres,mongodb,prisma,git,github&perline=14" alt="Core stack" />
 
-I've contributed to **50+ open source repositories**, working across frontend, backend, accessibility, documentation, developer tooling, and blockchain applications. Open source has been my biggest learning platform and continues to shape how I build software.
+<p align="center">
+  <img src="https://img.shields.io/badge/Stellar-0B0F19?style=flat-square&logo=stellar&logoColor=white" alt="Stellar" />
+  <img src="https://img.shields.io/badge/Soroban-0B0F19?style=flat-square&logoColor=white" alt="Soroban" />
+  <img src="https://img.shields.io/badge/Starknet-0B0F19?style=flat-square&logoColor=white" alt="Starknet" />
+  <img src="https://img.shields.io/badge/Cairo-0B0F19?style=flat-square&logoColor=white" alt="Cairo" />
+  <img src="https://img.shields.io/badge/WordPress-0B0F19?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress" />
+  <img src="https://img.shields.io/badge/Shopify-0B0F19?style=flat-square&logo=shopify&logoColor=white" alt="Shopify" />
+</p>
 
-## Current Focus
+<br/>
 
-- Zero-knowledge identity on Stellar
-- Full-stack web applications
-- Mobile applications
-- AI-powered products
-- Open source
+<h3>Open source</h3>
 
-## Find Me
+Open source has been my biggest teacher.<br/>
+I have worked across frontend, backend, accessibility, docs, developer tooling, and blockchain apps,<br/>
+and it still shapes how I write and review code.
 
-**Portfolio:** https://francis.ng
+<br/>
 
-**Email:** longsaarmuknaan@gmail.com
+<h3>GitHub</h3>
 
-**LinkedIn:** https://www.linkedin.com/in/francis-longsaar-1443b91b3
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jahrulezfrancis&show_icons=true&theme=tokyonight&hide_border=true&hide=stars,issues&count_private=true&commits_year=2026" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jahrulezfrancis&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
 
-**X:** https://x.com/Jahrulezfrancis
+<br/>
+
+<sub>Open to interesting problems. The fastest way to reach me is email.</sub>
+
+</div>
