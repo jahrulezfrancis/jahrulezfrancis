@@ -15,17 +15,18 @@
 
 ```ts
 const francis = {
-  role: "Full stack and blockchain engineer",
-  experience: "5 years shipping for startups, founders and open source teams",
-  openSource: "50+ repositories contributed to",
-  building: "Privacy preserving identity tooling on Stellar",
-  askMeAbout: ["Soroban", "Starknet", "Next.js", "React Native", "Prisma"],
+  role: "Full-stack & blockchain engineer",
+  experience: "5+ years building for startups, founders, and open-source teams",
+  openSource: "Contributed to 50+ repositories",
+  currentlyExploring: [ "Zero-knowledge identity", "Privacy-preserving applications",
+    "Decentralized infrastructure"],
+  ecosystems: ["Stellar", "Starknet", "BNB Chain"],
+  askMeAbout: ["TypeScript", "Next.js", "Node.js", "React Native", "Soroban"],
 };
 ```
-
-I build web apps, mobile apps, and blockchain products that people actually use.<br/>
-Lately I have been working on zero knowledge identity, tools that let someone prove a fact about themselves<br/>
-without handing over the data behind it.
+<br/>
+I build web apps, mobile apps, and blockchain products that solve real problems. <br/>
+Lately, I've been exploring zero-knowledge identity, privacy-preserving systems, and decentralized applications across ecosystems like Stellar, Starknet, and BNB Chain.
 
 <br/>
 
