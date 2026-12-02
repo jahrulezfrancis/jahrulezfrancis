@@ -43,12 +43,9 @@ At university I led the Google Developer Group on Campus from 2024 to 2025, and 
 
 ## Activity
 
-<sub>Includes private contributions.</sub>
-
 <p align="center">
-  <!-- <img height="160" src="https://github-readme-stats.vercel.app/api?username=Jahrulezfrancis&show_icons=true&theme=tokyonight&hide_border=true&hide=stars,issues&count_private=true&include_all_commits=true" alt="GitHub stats" /> -->
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jahrulezfrancis&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-</p>
+<img height="160" src="https://github-readme-stats-j-kappa.vercel.app/api?username=Jahrulezfrancis&show_icons=true&theme=tokyonight&hide_border=true&hide=stars,issues&count_private=true&include_all_commits=true" alt="GitHub stats" />
+<img height="160" src="https://github-readme-stats-j-kappa.vercel.app/api/top-langs/?username=Jahrulezfrancis&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 
 ---
 
